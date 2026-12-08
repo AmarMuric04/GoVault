@@ -49,6 +49,13 @@ export default function SettingsOptions() {
       </Button>
       <Button
         className="justify-start"
+        variant={mode === "export" ? "" : "link"}
+        asChild
+      >
+        <Link href="/settings/export">Export</Link>
+      </Button>
+      <Button
+        className="justify-start"
         variant={mode === "close-account" ? "outline" : "link"}
         asChild
       >
